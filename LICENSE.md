@@ -1,4 +1,4 @@
-#  
+#  Experience sol's rng like never before with sol's rng Script secure, the #1 Script. Includes unlimited stamina and one-hit kill for unbeatable
 
 
 
